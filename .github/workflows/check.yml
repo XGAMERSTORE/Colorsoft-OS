@@ -1,0 +1,9 @@
+name: Source checks
+on: [push, pull_request, workflow_dispatch]
+jobs:
+  syntax:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: sh -n scripts/probe.sh && bash -n scripts/build-gsi.sh
+      - run: sh scripts/probe.sh
