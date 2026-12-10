@@ -1,0 +1,2 @@
+# Hardware port contract
+No hardware ABI is assumed. Collect scripts/collect-hardware.sh output from an authorized Kindle shell. Display probe uses standard read-only Linux framebuffer ioctls; it does not refresh or change display modes. Compile with the verified target ABI toolchain. Determine vendor refresh ioctl ABI and waveform support from matching kernel sources before implementing composer. Do not write partitions. Android 16 compatibility, Binder, graphics allocator, input, Wi-Fi and suspend remain unverified. No Google proprietary packages included.
