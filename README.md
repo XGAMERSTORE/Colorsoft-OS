@@ -1,1 +1,2 @@
-# Colorsoft-OS
+# Colorsoft OS
+Experimental Android 16 AOSP port for Kindle Colorsoft. NOT bootable yet. Never flash generic images. Goals: color E Ink, touch, Wi-Fi, browser, APKs, optional authorized Google services and YouTube. Start with scripts/probe.sh on an authorized Kindle shell. scripts/build-gsi.sh builds a generic reference only on a dedicated Linux build host. Google Play certification is not guaranteed.
