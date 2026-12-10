@@ -1,0 +1,10 @@
+name: Display host tests
+on: [push, pull_request, workflow_dispatch]
+jobs:
+  display:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: make -C hardware/display
+      - run: cc -std=c11 -Wall -Wextra -Werror hardware/display/test_pixels.c -o /tmp/test_pixels && /tmp/test_pixels
+      - run: sh -n scripts/collect-hardware.sh
