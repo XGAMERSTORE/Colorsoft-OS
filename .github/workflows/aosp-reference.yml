@@ -1,0 +1,15 @@
+name: Android reference build
+on:
+  workflow_dispatch:
+jobs:
+  build:
+    runs-on: [self-hosted, linux, x64, aosp]
+    timeout-minutes: 720
+    steps:
+      - uses: actions/checkout@v4
+      - run: bash scripts/build-gsi.sh "$HOME/colorsoft-aosp16"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: generic-arm64-NOT-KINDLE-ROM
+          path: ~/colorsoft-aosp16/out/target/product/generic_arm64/system.img
+          if-no-files-found: error
