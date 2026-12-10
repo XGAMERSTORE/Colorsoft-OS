@@ -1,0 +1,2 @@
+# Build host
+Use a dedicated trusted Linux x86_64 build machine with AOSP dependencies, repo, sufficient RAM and at least 400 GB free disk. Register a dedicated GitHub runner with label aosp only if you accept the security implications of running repository code. The manual workflow builds a generic reference, not a Kindle ROM. Verify the current upstream manifest and lunch target before building. Do not expose a self-hosted runner to untrusted pull requests. Target kernel configuration must pass preliminary checks; actual device tests are mandatory.
